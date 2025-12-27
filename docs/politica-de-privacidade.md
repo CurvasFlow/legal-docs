@@ -11,9 +11,6 @@ Esta política está em conformidade com a **Lei Geral de Proteção de Dados (L
 ## 2. Controlador de Dados
 
 **Curvas Estética**  
-Endereço: [Inserir endereço]  
-E-mail: [Inserir e-mail]  
-WhatsApp: [Inserir número]
 
 ## 3. Dados Coletados
 
@@ -199,10 +196,7 @@ Você tem direito de apresentar reclamação à ANPD sobre tratamento de dados.
 Para questões sobre privacidade:
 
 **Curvas Estética**  
-WhatsApp: [Inserir número]  
-E-mail: [Inserir e-mail]  
-E-mail do DPO: [Inserir e-mail do DPO]  
-Endereço: [Inserir endereço]
+WhatsApp: (61) 9 8262-9075
 
 ---
 

@@ -1,7 +1,59 @@
 site_name: Documentos Legais
+site_description: Termos e políticas da organização
+site_url: https://seu-usuario.github.io/repo-name/  # Ajuste aqui
+
+# Navegação
 nav:
   - Home: index.md
   - Termo de Serviço: termo-de-servico.md
   - Política de Privacidade: politica-de-privacidade.md
-theme: mkdocs
-site_description: "Termos e políticas da organização"
+
+# Theme
+theme:
+  name: material
+  language: pt-BR
+  palette:
+    # Light mode
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Mudar para modo escuro
+    # Dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Mudar para modo claro
+  
+  features:
+    - navigation.instant      # Navegação SPA
+    - navigation.tracking     # Atualiza URL
+    - navigation.top          # Botão "voltar ao topo"
+    - search.suggest          # Sugestões de busca
+    - search.highlight        # Destaca termos buscados
+    - content.code.copy       # Botão copiar código
+
+# Plugins
+plugins:
+  - search:
+      lang: pt
+
+# Extensões Markdown
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - admonition
+  - attr_list
+  - md_in_html
+
+# Footer
+copyright: Copyright &copy; 2024 Sua Organização
+
+# Extras
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/seu-usuario

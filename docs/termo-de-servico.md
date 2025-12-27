@@ -155,9 +155,7 @@ Este Sistema opera em conformidade com:
 Para dúvidas sobre estes Termos:
 
 **Curvas Estética**  
-WhatsApp: [Inserir número]  
-E-mail: [Inserir e-mail]  
-Endereço: [Inserir endereço]
+WhatsApp: (61) 9 8262-9075
 
 ---
 
