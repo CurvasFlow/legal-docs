@@ -1,0 +1,7 @@
+site_name: Documentos Legais
+nav:
+  - Home: index.md
+  - Termo de Serviço: termo-de-servico.md
+  - Política de Privacidade: politica-de-privacidade.md
+theme: mkdocs
+site_description: "Termos e políticas da organização"
