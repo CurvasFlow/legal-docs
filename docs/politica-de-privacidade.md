@@ -121,11 +121,6 @@ Revogar consentimento a qualquer momento
 ### 7.8. Oposição (Art. 18, § 2º)
 Opor-se ao tratamento quando inadequado ou em violação à LGPD
 
-### 7.9. Como Exercer Seus Direitos
-**WhatsApp**: [Inserir número]  
-**E-mail**: [Inserir e-mail]  
-**Prazo de resposta**: até 15 dias úteis
-
 ## 8. Dados de Menores de Idade
 
 - Serviços destinados a maiores de 18 anos
@@ -162,17 +157,6 @@ Em caso de incidente relevante:
 - Alterações significativas serão comunicadas
 - Continuação do uso implica aceitação
 - Versões anteriores disponíveis mediante solicitação
-
-## 13. Encarregado de Dados (DPO)
-
-**Nome**: [Inserir nome]  
-**E-mail**: [Inserir e-mail do DPO]  
-**Telefone**: [Inserir telefone]
-
-O Encarregado é responsável por:
-- Receber reclamações e comunicações
-- Prestar esclarecimentos sobre tratamento
-- Interagir com a ANPD
 
 ## 14. Autoridade Nacional de Proteção de Dados (ANPD)
 
@@ -215,7 +199,7 @@ Ao fornecer documentos médicos, você consente expressamente com seu tratamento
 
 ---
 
-**Versão:** 1.0  
-**Última atualização:** 27 de dezembro de 2025
+**Versão:** 1.1  
+**Última atualização:** 2 de janeiro de 2026
 
 **Esta Política está em conformidade com a LGPD (Lei 13.709/2018).**
